@@ -1,0 +1,6 @@
+# Normalize all text to LF in the repository (cross-platform Python scripts)
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.skill binary

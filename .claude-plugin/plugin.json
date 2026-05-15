@@ -1,0 +1,26 @@
+{
+  "name": "belgian-tax",
+  "description": "Skill d'assistance pratique sur la fiscalité belge (FR/NL/EN) : IPP/PB, ISOC/VenB, TVA/BTW, précomptes, cotisations indépendants INASTI/RSVZ, réformes 2025-2026, avec 3 calculateurs Python. Estimation pédagogique — pas un avis fiscal.",
+  "version": "1.0.0",
+  "author": {
+    "name": "angellaudde",
+    "url": "https://github.com/angellaudde"
+  },
+  "homepage": "https://github.com/angellaudde/belgian-tax-skill",
+  "repository": "https://github.com/angellaudde/belgian-tax-skill",
+  "license": "MIT",
+  "keywords": [
+    "belgium",
+    "belgique",
+    "tax",
+    "fiscalite",
+    "ipp",
+    "isoc",
+    "tva",
+    "vat",
+    "btw",
+    "inasti",
+    "saas",
+    "claude-skill"
+  ]
+}

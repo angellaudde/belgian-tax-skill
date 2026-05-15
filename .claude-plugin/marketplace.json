@@ -1,0 +1,20 @@
+{
+  "name": "belgian-tax-marketplace",
+  "owner": {
+    "name": "angellaudde",
+    "url": "https://github.com/angellaudde"
+  },
+  "metadata": {
+    "description": "Marketplace pour le plugin belgian-tax (fiscalité belge pour Claude Code).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "belgian-tax",
+      "source": "./",
+      "description": "Fiscalité belge (FR/NL/EN) : IPP, ISOC, TVA, cotisations indépendants, réformes 2025-2026 + 3 calculateurs Python. Estimation pédagogique, pas un avis fiscal.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
